@@ -11,7 +11,6 @@ const peso = document.getElementById("pokemon-peso")
 async function pesquisa() {
     const termo = input.value
     try {
-        alert(termo)
 
         const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${termo}`)
 
