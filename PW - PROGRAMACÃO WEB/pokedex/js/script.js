@@ -22,6 +22,7 @@ async function pesquisa() {
         sprite.src = data.sprites.front_default
     } catch (error) {
         mensagem.textContent = "Pokémon não encontrado"
+        mensagem.style.color = "white"
     }
 }
 
