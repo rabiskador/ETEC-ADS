@@ -1,10 +1,16 @@
-const input = Document.getElementByID("pokemon")
-const button = Document.getElementByID("btn-pesquisar")
-const card = Document.getElementByID("card")
-const mensagem = Document.getElementByID("mensagem")
-const sprite = Document.getElementByID("pokemon-sprite")
-const nome = Document.getElementByID("pokemon-nome")
-const id = Document.getElementByID("pokemon-id")
-const tipo = Document.getElementByID("pokemon-tipo")
-const altura = Document.getElementByID("pokemon-altura")
-const peso = Document.getElementByID("pokemon-peso")
+const input = document.getElementById("pokemon")
+const button = document.getElementById("btn-pesquisa")
+const card = document.getElementById("card")
+const mensagem = document.getElementById("mensagem")
+const sprite = document.getElementById("pokemon-sprite")
+const nome = document.getElementById("pokemon-nome")
+const id = document.getElementById("pokemon-id")
+const tipo = document.getElementById("pokemon-tipo")
+const altura = document.getElementById("pokemon-altura")
+const peso = document.getElementById("pokemon-peso")
+
+async function pesquisa() {
+    alert("Pesquisando...") 
+}
+
+button.addEventListener("click", pesquisa)
