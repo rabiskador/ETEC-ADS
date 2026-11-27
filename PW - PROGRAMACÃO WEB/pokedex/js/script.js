@@ -10,7 +10,12 @@ const altura = document.getElementById("pokemon-altura")
 const peso = document.getElementById("pokemon-peso")
 
 async function pesquisa() {
-    alert("Pesquisando...") 
+    const termo = input.value
+    alert(termo)
+
+    const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${termo}`)
+
+    const data = await response.json()
 }
 
 button.addEventListener("click", pesquisa)
