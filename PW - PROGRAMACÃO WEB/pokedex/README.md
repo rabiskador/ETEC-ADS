@@ -49,7 +49,7 @@ Este projeto foi desenvolvido como atividade de estudo do curso Técnico em Aná
 
 ## 👨‍💻 Autor
 
-Desenvolvido como parte dos estudos de Programação Web.
+Maicon
 
 ## 📸 Demonstração do projeto
 
