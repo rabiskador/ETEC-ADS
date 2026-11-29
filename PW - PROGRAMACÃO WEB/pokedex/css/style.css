@@ -25,6 +25,7 @@ body {
     width: 100%;
     max-width: 500px;
     text-align: center;
+    color : white;
 }
 
 .pesquisa {
@@ -75,7 +76,7 @@ body {
 
 #pokemon-nome {
     text-transform: capitalize;
-    color: #3b4cca;
+    color: white;
     margin: 10px 0;
 }
 
